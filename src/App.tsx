@@ -93,6 +93,21 @@ export function App() {
             <div className="promo-sub">
               {profile.invitesJoined}/{profile.invitesTarget} joined
             </div>
+            <div
+              className="invite-bars"
+              role="progressbar"
+              aria-label="Invite progress"
+              aria-valuenow={profile.invitesJoined}
+              aria-valuemin={0}
+              aria-valuemax={profile.invitesTarget}
+            >
+              {Array.from({ length: profile.invitesTarget }, (_, idx) => (
+                <span
+                  key={idx}
+                  className={`invite-bar ${idx < profile.invitesJoined ? 'is-filled' : ''}`}
+                />
+              ))}
+            </div>
           </div>
         </button>
 
