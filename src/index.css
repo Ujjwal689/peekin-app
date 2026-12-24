@@ -299,6 +299,23 @@ body {
   margin-top: 3px;
 }
 
+.invite-bars {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 5px;
+  margin-top: 8px;
+}
+
+.invite-bar {
+  height: 4px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.28);
+}
+
+.invite-bar.is-filled {
+  background: #ffffff;
+}
+
 .menu-list {
   background: var(--surface);
   border-radius: 20px;
@@ -534,7 +551,7 @@ body {
   width: 100%;
   padding: 13px;
   border: none;
-  border-radius: 14px;
+  border-radius: 999px;
   background: linear-gradient(135deg, #5c59f7 0%, #3d3ae3 100%);
   color: #ffffff;
   font-family: inherit;
